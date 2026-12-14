@@ -28,6 +28,9 @@ import { renderListaEspera } from './sections/lista-espera.js';
 import { renderCorreos } from './sections/correos.js';
 import { renderAjustes } from './sections/ajustes.js';
 
+// El detector de arranque de admin/index.html deja de vigilar a partir de aquí.
+window.__adminBooted = true;
+
 /* ---- Errores no capturados → a la vista ------------------------------------
    En tablet/móvil no hay consola: un fallo de JS dejaba botones muertos sin
    ninguna pista. Mostramos el error para poder reportarlo desde el dispositivo. */
